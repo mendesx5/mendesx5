@@ -1,44 +1,136 @@
-# Gabriel Mendes
+<h3> Hi! I'm Gabriel Mendes! </h3>
 
-**Backend Developer · Java & Spring Boot · Python & AI**
+`Software Engineer` `Backend Developer`
 
-Computer Science student at Universidade Potiguar — Natal/RN, Brazil
+<table>
+  <tr>
+    <td>
+     <h3> About me: </h3>
+      <i>Engenheiro de Software em formação e estudante de Ciência da Computação, focado na construção de sistemas modulares, 
+        APIs REST e serviços distribuídos com Java, Python, Spring Boot, FastAPI e PostgreSQL.
+        Já desenvolvi aplicações completas cobrindo regras de negócio, autenticação/autorização, testes, Docker e CI/CD, e hoje 
+        aprofundo-me em Engenharia de IA — construindo um sistema RAG distribuído que integra um serviço em Java/Spring Boot 
+        a um microsserviço em Python/FastAPI via RabbitMQ.
+        Atualmente, aprofundo meus estudos em System Design, Design Patterns, Python e LLMs, junto aos fundamentos de AWS.
+        <br></br>
+        Alguns dos meus principais projetos: rag-assistant, CheckInHub, OdontoSystem e Reservas-api.</i>
+    </td>
+    <td>
+      <img src="https://github.com/mendesx5/mendesx5/blob/main/Fire-Pixel.gif" width="280">
+    </td>
+  </tr>
+</table>
 
-I build REST APIs with Java 21 and Spring Boot: JWT authentication, role-based access, relational modelling, Flyway migrations, automated tests, Docker and CI. I am now going deeper into applied AI, building a distributed RAG assistant where a Java API and a Python service talk over RabbitMQ.
+<h3> Skills and Tools: </h3>
+<img
+  align="left"
+  alt="Java"
+  title="Java"
+  width="30px"
+  style="paddingg-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+/>
+<img
+  align="left"
+  alt="Python"
+  title="Python"
+  width="30px"
+  style="paddingg-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+/>
+<img
+  align="left"
+  alt="Spring"
+  title="Spring"
+  width="30px"
+  style="paddingg-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
+/>
+<img
+  align="left"
+  alt="FastAPI"
+  title="FastAPI"
+  width="30px"
+  style="paddingg-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg"
+/>
+<img
+  align="left"
+  alt="RabbitMQ"
+  title="RabbitMQ"
+  width="30px"
+  style="paddingg-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg"
+/>
+<img
+  align="left"
+  alt="JavaScript"
+  title="JavaScript"
+  width="30px"
+  style="paddingg-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+/>
+<img
+  align="left"
+  alt="TypeScript"
+  title="TypeScript"
+  width="30px"
+  style="paddingg-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
+/>
+<img
+  align="left"
+  alt="React"
+  title="React"
+  width="30px"
+  style="paddingg-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+/>
+<img
+  align="left"
+  alt="PostgreSQL"
+  title="PostgreSQL"
+  width="30px"
+  style="paddingg-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+/>
+<img
+  align="left"
+  alt="Docker"
+  title="Docker"
+  width="30px"
+  style="paddingg-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+/>
+<img
+  align="left"
+  alt="Git"
+  title="Git"
+  width="30px"
+  style="paddingg-right: 10px;"
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+/>
 
-I work with AI-assisted development to move faster, and I review everything that gets generated. Architecture, security and data validation stay my call.
+<br></br>
 
-**Looking for my first developer role** — internship or junior, in Natal/RN or remote.
+<h3> Artificial Intelligence: </h3>
 
-## Projects
+[![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)](#)
+[![ChatGPT](https://custom-icon-badges.demolab.com/badge/ChatGPT-74aa9c?logo=openai&logoColor=white)](#)
+[![Google Gemini](https://img.shields.io/badge/Google%20Gemini-886FBF?logo=googlegemini&logoColor=fff)](#)
+[![Ollama](https://img.shields.io/badge/Ollama-fff?logo=ollama&logoColor=000)](#)
+[![LangChain](https://img.shields.io/badge/LangChain-1c3c3c.svg?logo=langchain&logoColor=white)](#)
 
-| Project | What it is | Status | Stack |
-|---|---|---|---|
-| [rag-assistant-api](https://github.com/mendesx5/rag-assistant-api) + [ai-service](https://github.com/mendesx5/rag-assistant-ai-service) | Corporate RAG assistant: upload PDFs and ask questions, answers grounded in the documents | Sprint 4 of 6 — ingestion, chunking and ChromaDB indexing working | Java 17 · Spring Boot · RabbitMQ · Python · FastAPI · ChromaDB · Groq |
-| [odonto-system-api](https://github.com/mendesx5/odonto-system-api) | Dental clinic management: scheduling, clinical records, odontogram, exam uploads, WhatsApp reminders | Complete | Java 21 · Spring Boot 3.5 · PostgreSQL · AWS S3 · Testcontainers |
-| [CheckInHub-api](https://github.com/mendesx5/CheckInHub-api) | Event registration and QR-code check-in, three access roles | MVP running, hardening | Java 21 · Spring Security · Flyway · Docker · GitHub Actions · GHCR |
-| [reservas-api](https://github.com/mendesx5/reservas-api) | Venue booking: availability, time conflicts, Mercado Pago webhook, expiry job | Complete | Java 21 · Spring Boot 3.5 · Flyway · JWT |
-| [GestRH](https://github.com/mendesx5/GestRH) | HR system — university team project run with Scrum. I own the backend | Sprint 4, active | Java · Spring Boot · React · PostgreSQL |
-| [VetAgenda-api](https://github.com/mendesx5/VetAgenda-api) | Veterinary clinic scheduling, conflict validation | Complete | Java 21 · Spring Boot · JWT |
+---
 
-Also in progress, in a private repo: a 24/7 AI customer-service assistant for WhatsApp.
+<h3> Social: </h3>
 
-## Stack
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_gmndes/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gabrielmendes06/)
 
-**Backend** — Java 17/21 · Spring Boot · Spring Security · JWT · Spring Data JPA · Hibernate · Maven
+---
 
-**Data** — PostgreSQL · Flyway · SQL
+<h3> Github Status: </h3>
 
-**Testing** — JUnit 5 · Mockito · Testcontainers
-
-**Infra** — Docker · Docker Compose · GitHub Actions · GHCR · Render · Vercel · AWS S3
-
-**Python and AI** — FastAPI · RabbitMQ · LangChain · ChromaDB · embeddings · RAG
-
-**AI-assisted development** — agent workflows, prompt engineering, review of generated code
-
-**Frontend** — React · TypeScript · Tailwind
-
-## Contact
-
-bielmendes2208@gmail.com · [LinkedIn](https://www.linkedin.com/in/gabrielmendes06/)
+![](https://github-readme-stats.vercel.app/api?username=mendesx5&theme=jolly&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=mendesx5&theme=jolly&hide_border=false)<br/>
